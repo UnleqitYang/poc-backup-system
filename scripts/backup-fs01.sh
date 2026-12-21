@@ -19,7 +19,7 @@ set -u                                    # Abbruch bei unbekannten Variablen
 QUELLHOST="192.168.10.11"                 # File-Server fs01
 QUELLEN=("/etc" "/home" "/DATA")          # zu sichernde Verzeichnisse
 ZIEL="/backup/fs01"                       # Zielverzeichnis auf bk01
-VERSIONEN=${VERSIONEN:-4}                # Anzahl Versionen, beim Aufruf aenderbar
+VERSIONEN=4                               # so viele Versionen bleiben
 SSHKEY="/root/.ssh/backup_fs01"           # eigener Schluessel nur fuer das Backup
 LOG="/var/log/backup-fs01.log"            # Protokolldatei
 STEMPEL=$(date +%Y-%m-%d_%H-%M-%S)        # Name der neuen Version
