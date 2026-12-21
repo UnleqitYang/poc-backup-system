@@ -34,3 +34,9 @@ Voraussetzung: SSH-Schluessel **/root/.ssh/backup_fs01** auf bk01, auf fs01 in a
 ## Sicherheit
 
 Im Repository liegen keine Schluessel und keine Passwoerter.
+
+## Mitarbeiten
+
+- Der Branch **main** ist geschuetzt: Aenderungen nur ueber Pull Request.
+- Neue Arbeit immer in einem eigenen Branch (z. B. feature/...).
+- Beispiel fuer 7 Versionen: VERSIONEN=7 /usr/local/sbin/backup-fs01.sh
