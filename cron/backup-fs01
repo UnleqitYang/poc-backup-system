@@ -1,0 +1,7 @@
+# /etc/cron.d/backup-fs01
+# Taegliches Backup des File-Servers fs01 um 02:30 Uhr.
+# 4 Versionen = die letzten 4 Tage sind rueckwirkend verfuegbar.
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+# Min Std Tag Monat Wochentag Benutzer Befehl
+30 2 * * * root /usr/local/sbin/backup-fs01.sh
